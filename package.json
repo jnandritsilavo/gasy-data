@@ -1,0 +1,60 @@
+{
+  "name": "gasy-data",
+  "version": "1.0.0",
+  "description": "Données malgaches pour développeurs : numéros de téléphone et opérateurs, régions et districts, montants en ariary, fausses données de test et anonymisation. Malagasy data for developers.",
+  "main": "gasy-data.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./gasy-data.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "gasy-data": "bin/gasy-data.js"
+  },
+  "files": [
+    "gasy-data.js",
+    "index.mjs",
+    "index.d.ts",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "construire": "node scripts/construire.js",
+    "attendu": "node scripts/attendu.js"
+  },
+  "keywords": [
+    "Madagascar",
+    "malagasy",
+    "malgache",
+    "téléphone",
+    "phone number",
+    "Yas",
+    "Telma",
+    "Orange",
+    "Airtel",
+    "régions",
+    "districts",
+    "ariary",
+    "faker",
+    "fake data",
+    "anonymisation",
+    "RGPD",
+    "test data"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jnandritsilavo/gasy-data.git"
+  },
+  "homepage": "https://github.com/jnandritsilavo/gasy-data#readme",
+  "bugs": {
+    "url": "https://github.com/jnandritsilavo/gasy-data/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

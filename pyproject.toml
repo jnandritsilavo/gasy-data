@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gasy-data"
+version = "1.0.0"
+description = "Données malgaches pour développeurs : téléphones et opérateurs, régions et districts, ariary, fausses données et anonymisation."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["Madagascar", "malagasy", "téléphone", "Yas", "Orange", "Airtel", "régions", "districts", "ariary", "faker", "anonymisation"]
+
+[project.urls]
+Homepage = "https://github.com/jnandritsilavo/gasy-data"
+
+[project.scripts]
+gasy-data = "gasy_data.__main__:main"
+
+[tool.setuptools]
+packages = ["gasy_data"]
+
+[tool.setuptools.package-data]
+gasy_data = ["donnees.json"]

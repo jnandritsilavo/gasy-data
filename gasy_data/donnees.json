@@ -1,0 +1,50 @@
+{
+  "version": "2026-12-22",
+  "sources": {
+    "operateurs": "Wikipedia « Telephone numbers in Madagascar » ; Telma 038 (L'Express de Madagascar, 18/01/2022) ; Orange 037 (Newsmada, 03/11/2023) ; Airtel 035 (L'Express de Madagascar via AllAfrica, 29/06/2026)",
+    "regions": "Wikipedia « Districts of Madagascar » (24 régions, 114 districts), lu le 22/12/2026"
+  },
+  "indicatif": "261",
+  "prefixes": {
+    "032": { "operateur": "Orange", "type": "mobile" },
+    "033": { "operateur": "Airtel", "type": "mobile" },
+    "034": { "operateur": "Yas", "ancienNom": "Telma", "type": "mobile" },
+    "035": { "operateur": "Airtel", "type": "mobile" },
+    "037": { "operateur": "Orange", "type": "mobile" },
+    "038": { "operateur": "Yas", "ancienNom": "Telma", "type": "mobile" },
+    "039": { "operateur": "Blueline", "type": "mobile" },
+    "020": { "operateur": null, "type": "fixe" }
+  },
+  "regions": [
+    { "nom": "Alaotra-Mangoro", "province": "Toamasina", "districts": ["Ambatondrazaka", "Amparafaravola", "Andilamena", "Anosibe An'ala", "Moramanga"] },
+    { "nom": "Amoron'i Mania", "province": "Fianarantsoa", "districts": ["Ambatofinandrahana", "Ambositra", "Fandriana", "Manandriana"] },
+    { "nom": "Analamanga", "province": "Antananarivo", "districts": ["Ambohidratrimo", "Andramasina", "Anjozorobe", "Ankazobe", "Antananarivo Atsimondrano", "Antananarivo Avaradrano", "Antananarivo Renivohitra", "Manjakandriana"] },
+    { "nom": "Analanjirofo", "province": "Toamasina", "districts": ["Fenoarivo Atsinanana", "Nosy Boraha", "Soanierana Ivongo", "Vavatenina"] },
+    { "nom": "Androy", "province": "Toliara", "districts": ["Ambovombe Androy", "Bekily", "Beloha", "Tsihombe"] },
+    { "nom": "Anosy", "province": "Toliara", "districts": ["Amboasary Atsimo", "Betroka", "Taolagnaro"] },
+    { "nom": "Atsimo-Andrefana", "province": "Toliara", "districts": ["Ampanihy", "Ankazoabo Atsimo", "Benenitra", "Beroroha", "Betioky Atsimo", "Morombe", "Sakaraha", "Toliara I", "Toliara II"] },
+    { "nom": "Atsimo-Atsinanana", "province": "Fianarantsoa", "districts": ["Befotaka", "Farafangana", "Midongy Atsimo", "Vangaindrano", "Vondrozo"] },
+    { "nom": "Atsinanana", "province": "Toamasina", "districts": ["Antanambao Manampotsy", "Mahanoro", "Marolambo", "Toamasina I", "Toamasina II", "Vatomandry", "Vohibinany"] },
+    { "nom": "Ambatosoa", "province": "Toamasina", "districts": ["Mananara Avaratra", "Maroantsetra"] },
+    { "nom": "Betsiboka", "province": "Mahajanga", "districts": ["Kandreho", "Maevatanana", "Tsaratanana"] },
+    { "nom": "Boeny", "province": "Mahajanga", "districts": ["Ambato Boeny", "Mahajanga I", "Mahajanga II", "Marovoay", "Mitsinjo", "Soalala"] },
+    { "nom": "Bongolava", "province": "Antananarivo", "districts": ["Fenoarivo Afovoany", "Tsiroanomandidy"] },
+    { "nom": "Diana", "province": "Antsiranana", "districts": ["Ambanja", "Ambilobe", "Antsiranana I", "Antsiranana II", "Nosy Be"] },
+    { "nom": "Fitovinany", "province": "Fianarantsoa", "districts": ["Ikongo", "Manakara Atsimo", "Vohipeno"] },
+    { "nom": "Haute Matsiatra", "province": "Fianarantsoa", "districts": ["Ambalavao", "Ambohimahasoa", "Fianarantsoa I", "Ikalamavony", "Isandra", "Lalangina", "Vohibato"] },
+    { "nom": "Ihorombe", "province": "Fianarantsoa", "districts": ["Iakora", "Ihosy", "Ivohibe"] },
+    { "nom": "Itasy", "province": "Antananarivo", "districts": ["Arivonimamo", "Miarinarivo", "Soavinandriana"] },
+    { "nom": "Melaky", "province": "Mahajanga", "districts": ["Ambatomainty", "Antsalova", "Besalampy", "Maintirano", "Morafenobe"] },
+    { "nom": "Menabe", "province": "Toliara", "districts": ["Belon'i Tsiribihina", "Mahabo", "Manja", "Miandrivazo", "Morondava"] },
+    { "nom": "Sava", "province": "Antsiranana", "districts": ["Andapa", "Antalaha", "Sambava", "Vohemar"] },
+    { "nom": "Sofia", "province": "Mahajanga", "districts": ["Analalava", "Antsohihy", "Bealanana", "Befandriana Avaratra", "Boriziny Vaovao", "Mampikony", "Mandritsara"] },
+    { "nom": "Vakinankaratra", "province": "Antananarivo", "districts": ["Ambatolampy", "Antanifotsy", "Antsirabe I", "Antsirabe II", "Betafo", "Faratsiho", "Mandoto"] },
+    { "nom": "Vatovavy", "province": "Fianarantsoa", "districts": ["Ifanadiana", "Mananjary", "Nosy Varika"] }
+  ],
+  "prenoms": {
+    "M": ["Andry", "Haja", "Hery", "Heriniaina", "Fanomezantsoa", "Faneva", "Feno", "Fetra", "Fidy", "Jery", "Mahery", "Mamy", "Manitra", "Mbola", "Naina", "Rado", "Rija", "Rindra", "Sitraka", "Solofo", "Tahina", "Tojo", "Toky", "Tsilavina", "Tsiry", "Zo", "Ando", "Njaka", "Mamitiana", "Vonjy", "Jean", "Patrick", "Eric", "Thierry"],
+    "F": ["Aina", "Bodo", "Domoina", "Fanja", "Faniry", "Fara", "Fenosoa", "Fitia", "Hanitra", "Hanta", "Holy", "Kanto", "Lalao", "Malala", "Mialy", "Mihaja", "Miora", "Nirina", "Nomena", "Noro", "Onja", "Ravo", "Sarobidy", "Soa", "Tahiry", "Tsiky", "Vola", "Volana", "Voahirana", "Hasina", "Marie", "Christine", "Nathalie", "Hortense"]
+  },
+  "noms": ["Rakoto", "Rabe", "Rasoa", "Rakotomalala", "Rakotondrabe", "Rakotoarisoa", "Rakotonirina", "Rakotovao", "Rakotozafy", "Randrianarivelo", "Randriamampionona", "Randrianasolo", "Randriamanantena", "Randriambololona", "Rasolofonirina", "Rasoanaivo", "Rasolondraibe", "Razafindrakoto", "Razafimahatratra", "Razafindrabe", "Razanamparany", "Rabearivelo", "Ravelojaona", "Ravelonarivo", "Rajaonarison", "Rajaonarivelo", "Ratsimbazafy", "Ramaroson", "Rafanomezantsoa", "Andrianjafy", "Andriamanalina", "Andrianarisoa", "Rahelimalala", "Rahaingo", "Ranaivoson", "Ramiandrisoa", "Rabemanana", "Rasamimanana", "Ralambomanana", "Rakotobe"],
+  "domainesEmail": ["example.com", "example.org", "example.net"]
+}

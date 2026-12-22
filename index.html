@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gasy-data : données malgaches pour développeurs</title>
+  <meta name="description" content="Vérifier des numéros malgaches, retrouver régions et districts, créer de fausses données et anonymiser un CSV. Hors ligne, rien n'est envoyé.">
+  <style>
+    :root {
+      --fond: #f7f7f4; --carte: #ffffff; --texte: #1d1f1c; --doux: #5e635b; --ligne: #dfe2da;
+      --rouge: #c8102e; --vert: #007a3d; --focus: #1f6feb; --rayon: 12px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --fond: #141613; --carte: #1d201c; --texte: #ecefe8; --doux: #a7ada2; --ligne: #353a33;
+        --rouge: #ff5a6e; --vert: #3fcf86; --focus: #6ea8ff; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      background: var(--fond); color: var(--texte); line-height: 1.5; }
+    .bandeau { height: 6px; background: linear-gradient(90deg, #fff 0 33%, var(--rouge) 33% 66%, var(--vert) 66%); border-bottom: 1px solid var(--ligne); }
+    main { max-width: 900px; margin: 0 auto; padding: 28px 18px 48px; }
+    h1 { font-size: 1.7rem; margin: 0 0 4px; }
+    .sous { color: var(--doux); margin: 0 0 20px; }
+    nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    nav button { font: inherit; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--ligne);
+      background: var(--carte); color: var(--texte); cursor: pointer; }
+    nav button[aria-selected="true"] { background: var(--vert); border-color: var(--vert); color: #fff; }
+    .carte { background: var(--carte); border: 1px solid var(--ligne); border-radius: var(--rayon); padding: 18px; margin-bottom: 18px; }
+    .carte[hidden] { display: none; }
+    label.titre { display: block; font-weight: 600; margin-bottom: 6px; }
+    textarea, input[type=text], input[type=number], select {
+      font: inherit; color: var(--texte); background: transparent; border: 1px solid var(--ligne);
+      border-radius: 8px; padding: 6px 10px; }
+    textarea { width: 100%; min-height: 120px; font-family: ui-monospace, Consolas, monospace; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .ligne { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 12px 0; }
+    .bouton { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--vert);
+      background: var(--vert); color: #fff; cursor: pointer; }
+    .bouton.second { background: transparent; color: var(--texte); border-color: var(--ligne); }
+    .tableau { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--ligne); vertical-align: top; }
+    th { color: var(--doux); font-weight: 600; }
+    td.ko { color: var(--rouge); }
+    td.ok { color: var(--vert); font-weight: 600; }
+    .aide { color: var(--doux); font-size: 0.92rem; }
+    .erreur { color: var(--rouge); min-height: 1.4em; }
+    footer { color: var(--doux); font-size: 0.85rem; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="bandeau"></div>
+  <main>
+    <h1>Gasy-data</h1>
+    <p class="sous">Données malgaches pour développeurs. Tout se passe dans votre navigateur : rien n'est envoyé sur Internet.</p>
+
+    <nav role="tablist">
+      <button role="tab" aria-selected="true" data-onglet="tel">Numéros</button>
+      <button role="tab" aria-selected="false" data-onglet="geo">Régions et districts</button>
+      <button role="tab" aria-selected="false" data-onglet="faux">Fausses données</button>
+      <button role="tab" aria-selected="false" data-onglet="anon">Anonymiser un CSV</button>
+    </nav>
+
+    <section class="carte" id="onglet-tel">
+      <label class="titre" for="numeros">Numéros de téléphone, un par ligne</label>
+      <textarea id="numeros" spellcheck="false">034 12 345 67
++261 32 11 222 33
+0351234567
+036 12 345 67</textarea>
+      <div class="ligne">
+        <button class="bouton second" id="copier-tel">Copier le tableau pour Excel</button>
+        <span class="aide">Opérateurs reconnus : Orange (032, 037), Airtel (033, 035), Yas, ex-Telma (034, 038), Blueline (039), fixe (020).</span>
+      </div>
+      <div class="tableau"><table id="tableau-tel"></table></div>
+    </section>
+
+    <section class="carte" id="onglet-geo" hidden>
+      <label class="titre" for="recherche-geo">Chercher une région ou un district</label>
+      <input type="text" id="recherche-geo" placeholder="ex. Itasy, ambato boeny" style="width:100%">
+      <p class="aide" id="compte-geo"></p>
+      <div class="tableau"><table id="tableau-geo"></table></div>
+    </section>
+
+    <section class="carte" id="onglet-faux" hidden>
+      <div class="ligne">
+        <label>Nombre <input type="number" id="nombre" value="20" min="1" max="10000" style="width:7em"></label>
+        <label>Graine <input type="text" id="graine" value="2026" style="width:9em"></label>
+        <button class="bouton" id="generer">Créer</button>
+        <button class="bouton second" id="telecharger-csv">Télécharger en CSV</button>
+        <button class="bouton second" id="telecharger-json">Télécharger en JSON</button>
+      </div>
+      <p class="aide">La même graine donne toujours les mêmes personnes, ici comme dans la bibliothèque JavaScript ou Python. Les e-mails utilisent des domaines réservés aux exemples (example.com).</p>
+      <div class="tableau"><table id="tableau-faux"></table></div>
+    </section>
+
+    <section class="carte" id="onglet-anon" hidden>
+      <label class="titre" for="fichier">Fichier CSV (séparateur ; ou ,)</label>
+      <input type="file" id="fichier" accept=".csv,text/csv,text/plain">
+      <div class="ligne">
+        <label>Clé secrète <input type="text" id="cle" placeholder="gardez-la pour vous" style="width:14em"></label>
+        <button class="bouton" id="anonymiser" disabled>Anonymiser et télécharger</button>
+      </div>
+      <p class="aide">Avec la même clé, une même valeur est toujours remplacée de la même façon : un client présent dans deux fichiers garde le même faux nom. Sans clé, n'importe qui peut refaire le remplacement.</p>
+      <p class="erreur" id="erreur-anon"></p>
+      <div class="tableau"><table id="tableau-colonnes"></table></div>
+    </section>
+
+    <footer>Gasy-data, licence MIT. Données : préfixes des opérateurs et découpage en 24 régions et 114 districts, à jour du 22 décembre 2026.</footer>
+  </main>
+  <script src="gasy-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

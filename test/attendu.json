@@ -1,0 +1,1044 @@
+{
+  "empreintes": [
+    [
+      "",
+      2166136261
+    ],
+    [
+      "a",
+      3826002220
+    ],
+    [
+      "Ambohimanarina",
+      825658304
+    ],
+    [
+      "Amoron'i Mania",
+      371259001
+    ],
+    [
+      "été",
+      4290086935
+    ],
+    [
+      "マダガスカル",
+      3553153587
+    ]
+  ],
+  "hasard": [
+    [
+      1,
+      [
+        0.6270739405881613,
+        0.002735721180215478,
+        0.5274470399599522,
+        0.9810509674716741,
+        0.9683778982143849
+      ]
+    ],
+    [
+      42,
+      [
+        0.6011037519201636,
+        0.44829055899754167,
+        0.8524657934904099,
+        0.6697340414393693,
+        0.17481389874592423
+      ]
+    ],
+    [
+      4294967295,
+      [
+        0.8964226141106337,
+        0.189478256739676,
+        0.7156526781618595,
+        0.9440599093213677,
+        0.8452364315744489
+      ]
+    ],
+    [
+      "graine",
+      [
+        0.8955831341445446,
+        0.7515412522479892,
+        0.008199941599741578,
+        0.9254895290359855,
+        0.46447435207664967
+      ]
+    ]
+  ],
+  "telephones": [
+    {
+      "valide": true,
+      "saisie": "034 12 345 67",
+      "type": "mobile",
+      "operateur": "Yas",
+      "ancienNom": "Telma",
+      "prefixe": "034",
+      "national": "0341234567",
+      "international": "+261341234567",
+      "affichage": "034 12 345 67",
+      "affichageInternational": "+261 34 12 345 67"
+    },
+    {
+      "valide": true,
+      "saisie": "+261 34 12 345 67",
+      "type": "mobile",
+      "operateur": "Yas",
+      "ancienNom": "Telma",
+      "prefixe": "034",
+      "national": "0341234567",
+      "international": "+261341234567",
+      "affichage": "034 12 345 67",
+      "affichageInternational": "+261 34 12 345 67"
+    },
+    {
+      "valide": true,
+      "saisie": "00261341234567",
+      "type": "mobile",
+      "operateur": "Yas",
+      "ancienNom": "Telma",
+      "prefixe": "034",
+      "national": "0341234567",
+      "international": "+261341234567",
+      "affichage": "034 12 345 67",
+      "affichageInternational": "+261 34 12 345 67"
+    },
+    {
+      "valide": true,
+      "saisie": "341234567",
+      "type": "mobile",
+      "operateur": "Yas",
+      "ancienNom": "Telma",
+      "prefixe": "034",
+      "national": "0341234567",
+      "international": "+261341234567",
+      "affichage": "034 12 345 67",
+      "affichageInternational": "+261 34 12 345 67"
+    },
+    {
+      "valide": true,
+      "saisie": "+261 (0)32 11 222 33",
+      "type": "mobile",
+      "operateur": "Orange",
+      "ancienNom": null,
+      "prefixe": "032",
+      "national": "0321122233",
+      "international": "+261321122233",
+      "affichage": "032 11 222 33",
+      "affichageInternational": "+261 32 11 222 33"
+    },
+    {
+      "valide": true,
+      "saisie": "033.12.345.67",
+      "type": "mobile",
+      "operateur": "Airtel",
+      "ancienNom": null,
+      "prefixe": "033",
+      "national": "0331234567",
+      "international": "+261331234567",
+      "affichage": "033 12 345 67",
+      "affichageInternational": "+261 33 12 345 67"
+    },
+    {
+      "valide": true,
+      "saisie": "0351234567",
+      "type": "mobile",
+      "operateur": "Airtel",
+      "ancienNom": null,
+      "prefixe": "035",
+      "national": "0351234567",
+      "international": "+261351234567",
+      "affichage": "035 12 345 67",
+      "affichageInternational": "+261 35 12 345 67"
+    },
+    {
+      "valide": true,
+      "saisie": "037 99 000 11",
+      "type": "mobile",
+      "operateur": "Orange",
+      "ancienNom": null,
+      "prefixe": "037",
+      "national": "0379900011",
+      "international": "+261379900011",
+      "affichage": "037 99 000 11",
+      "affichageInternational": "+261 37 99 000 11"
+    },
+    {
+      "valide": true,
+      "saisie": "038-55-444-33",
+      "type": "mobile",
+      "operateur": "Yas",
+      "ancienNom": "Telma",
+      "prefixe": "038",
+      "national": "0385544433",
+      "international": "+261385544433",
+      "affichage": "038 55 444 33",
+      "affichageInternational": "+261 38 55 444 33"
+    },
+    {
+      "valide": true,
+      "saisie": "039 12 345 67",
+      "type": "mobile",
+      "operateur": "Blueline",
+      "ancienNom": null,
+      "prefixe": "039",
+      "national": "0391234567",
+      "international": "+261391234567",
+      "affichage": "039 12 345 67",
+      "affichageInternational": "+261 39 12 345 67"
+    },
+    {
+      "valide": true,
+      "saisie": "020 22 123 45",
+      "type": "fixe",
+      "operateur": null,
+      "ancienNom": null,
+      "prefixe": "020",
+      "national": "0202212345",
+      "international": "+261202212345",
+      "affichage": "020 22 123 45",
+      "affichageInternational": "+261 20 22 123 45"
+    },
+    {
+      "valide": false,
+      "saisie": "0361234567",
+      "raison": "Préfixe 036 inconnu."
+    },
+    {
+      "valide": false,
+      "saisie": "+33612345678",
+      "raison": "Ce n'est pas un numéro de Madagascar (+261)."
+    },
+    {
+      "valide": false,
+      "saisie": "12345",
+      "raison": "Un numéro malgache a 10 chiffres en comptant le 0 du début."
+    },
+    {
+      "valide": false,
+      "saisie": "",
+      "raison": "Numéro vide."
+    },
+    {
+      "valide": false,
+      "saisie": "abc",
+      "raison": "Le numéro contient des lettres."
+    }
+  ],
+  "personnes": {
+    "1": [
+      {
+        "nom": "RABEARIVELO",
+        "prenom": "Aina",
+        "sexe": "F",
+        "dateNaissance": "2004-07-18",
+        "telephone": "033 67 494 41",
+        "email": "aina.rabearivelo40@example.com",
+        "adresse": "Lot I F 14, Ifanadiana",
+        "district": "Ifanadiana",
+        "region": "Vatovavy"
+      },
+      {
+        "nom": "RANDRIANASOLO",
+        "prenom": "Ando",
+        "sexe": "M",
+        "dateNaissance": "1961-12-18",
+        "telephone": "034 57 226 57",
+        "email": "ando.randrianasolo20@example.net",
+        "adresse": "Lot III J 198, Ambovombe Androy",
+        "district": "Ambovombe Androy",
+        "region": "Androy"
+      },
+      {
+        "nom": "RAKOTONIRINA",
+        "prenom": "Zo",
+        "sexe": "M",
+        "dateNaissance": "1979-01-03",
+        "telephone": "033 17 512 06",
+        "email": "zo.rakotonirina86@example.com",
+        "adresse": "Lot VI H 81, Toliara II",
+        "district": "Toliara II",
+        "region": "Atsimo-Andrefana"
+      },
+      {
+        "nom": "RALAMBOMANANA",
+        "prenom": "Tsilavina",
+        "sexe": "M",
+        "dateNaissance": "1991-11-13",
+        "telephone": "039 89 108 28",
+        "email": "tsilavina.ralambomanana51@example.net",
+        "adresse": "Lot V B 135, Antanifotsy",
+        "district": "Antanifotsy",
+        "region": "Vakinankaratra"
+      },
+      {
+        "nom": "RAKOTOBE",
+        "prenom": "Faniry",
+        "sexe": "F",
+        "dateNaissance": "1977-11-12",
+        "telephone": "032 43 655 08",
+        "email": "faniry.rakotobe85@example.com",
+        "adresse": "Lot I D 178, Nosy Boraha",
+        "district": "Nosy Boraha",
+        "region": "Analanjirofo"
+      }
+    ],
+    "42": [
+      {
+        "nom": "RANAIVOSON",
+        "prenom": "Mihaja",
+        "sexe": "F",
+        "dateNaissance": "1968-01-16",
+        "telephone": "035 26 842 87",
+        "email": "mihaja.ranaivoson31@example.com",
+        "adresse": "Lot IV H 122, Vohibato",
+        "district": "Vohibato",
+        "region": "Haute Matsiatra"
+      },
+      {
+        "nom": "RAHAINGO",
+        "prenom": "Rija",
+        "sexe": "M",
+        "dateNaissance": "1987-04-01",
+        "telephone": "032 20 175 01",
+        "email": "rija.rahaingo84@example.org",
+        "adresse": "Lot V D 90, Ambatofinandrahana",
+        "district": "Ambatofinandrahana",
+        "region": "Amoron'i Mania"
+      },
+      {
+        "nom": "RAVELOJAONA",
+        "prenom": "Haja",
+        "sexe": "M",
+        "dateNaissance": "1971-04-12",
+        "telephone": "037 23 785 22",
+        "email": "haja.ravelojaona30@example.com",
+        "adresse": "Lot IV H 138, Manakara Atsimo",
+        "district": "Manakara Atsimo",
+        "region": "Fitovinany"
+      },
+      {
+        "nom": "RASAMIMANANA",
+        "prenom": "Domoina",
+        "sexe": "F",
+        "dateNaissance": "2003-05-07",
+        "telephone": "032 10 346 80",
+        "email": "domoina.rasamimanana72@example.net",
+        "adresse": "Lot II H 36, Mananara Avaratra",
+        "district": "Mananara Avaratra",
+        "region": "Ambatosoa"
+      },
+      {
+        "nom": "RAKOTONDRABE",
+        "prenom": "Volana",
+        "sexe": "F",
+        "dateNaissance": "1985-11-21",
+        "telephone": "039 45 353 72",
+        "email": "volana.rakotondrabe45@example.net",
+        "adresse": "Lot V M 178, Nosy Varika",
+        "district": "Nosy Varika",
+        "region": "Vatovavy"
+      },
+      {
+        "nom": "RANDRIANASOLO",
+        "prenom": "Sitraka",
+        "sexe": "M",
+        "dateNaissance": "1992-01-19",
+        "telephone": "034 79 048 19",
+        "email": "sitraka.randrianasolo18@example.net",
+        "adresse": "Lot V C 83, Anjozorobe",
+        "district": "Anjozorobe",
+        "region": "Analamanga"
+      },
+      {
+        "nom": "RANDRIAMBOLOLONA",
+        "prenom": "Toky",
+        "sexe": "M",
+        "dateNaissance": "1988-12-05",
+        "telephone": "039 37 318 30",
+        "email": "toky.randriambololona74@example.org",
+        "adresse": "Lot VI K 42, Beloha",
+        "district": "Beloha",
+        "region": "Androy"
+      },
+      {
+        "nom": "RAKOTOVAO",
+        "prenom": "Miora",
+        "sexe": "F",
+        "dateNaissance": "1992-06-15",
+        "telephone": "037 22 302 95",
+        "email": "miora.rakotovao98@example.com",
+        "adresse": "Lot II G 59, Ambatofinandrahana",
+        "district": "Ambatofinandrahana",
+        "region": "Amoron'i Mania"
+      },
+      {
+        "nom": "RASOLONDRAIBE",
+        "prenom": "Naina",
+        "sexe": "M",
+        "dateNaissance": "1978-05-01",
+        "telephone": "034 83 465 52",
+        "email": "naina.rasolondraibe33@example.com",
+        "adresse": "Lot II H 44, Ihosy",
+        "district": "Ihosy",
+        "region": "Ihorombe"
+      },
+      {
+        "nom": "RANDRIAMANANTENA",
+        "prenom": "Tsilavina",
+        "sexe": "M",
+        "dateNaissance": "1974-06-08",
+        "telephone": "032 52 437 98",
+        "email": "tsilavina.randriamanantena44@example.com",
+        "adresse": "Lot VI F 168, Antananarivo Avaradrano",
+        "district": "Antananarivo Avaradrano",
+        "region": "Analamanga"
+      },
+      {
+        "nom": "RAKOTOARISOA",
+        "prenom": "Mihaja",
+        "sexe": "F",
+        "dateNaissance": "1997-02-24",
+        "telephone": "033 35 948 87",
+        "email": "mihaja.rakotoarisoa6@example.com",
+        "adresse": "Lot II F 135, Ambalavao",
+        "district": "Ambalavao",
+        "region": "Haute Matsiatra"
+      },
+      {
+        "nom": "RAHELIMALALA",
+        "prenom": "Hortense",
+        "sexe": "F",
+        "dateNaissance": "1998-07-02",
+        "telephone": "038 53 486 39",
+        "email": "hortense.rahelimalala62@example.com",
+        "adresse": "Lot VI B 73, Fianarantsoa I",
+        "district": "Fianarantsoa I",
+        "region": "Haute Matsiatra"
+      },
+      {
+        "nom": "RAJAONARIVELO",
+        "prenom": "Hery",
+        "sexe": "M",
+        "dateNaissance": "2003-12-22",
+        "telephone": "039 47 121 02",
+        "email": "hery.rajaonarivelo44@example.org",
+        "adresse": "Lot V J 157, Soavinandriana",
+        "district": "Soavinandriana",
+        "region": "Itasy"
+      },
+      {
+        "nom": "RAZANAMPARANY",
+        "prenom": "Toky",
+        "sexe": "M",
+        "dateNaissance": "1981-07-29",
+        "telephone": "035 43 315 25",
+        "email": "toky.razanamparany55@example.org",
+        "adresse": "Lot III B 1, Maroantsetra",
+        "district": "Maroantsetra",
+        "region": "Ambatosoa"
+      },
+      {
+        "nom": "RASOA",
+        "prenom": "Eric",
+        "sexe": "M",
+        "dateNaissance": "1979-10-19",
+        "telephone": "035 08 032 75",
+        "email": "eric.rasoa10@example.net",
+        "adresse": "Lot V H 159, Bealanana",
+        "district": "Bealanana",
+        "region": "Sofia"
+      },
+      {
+        "nom": "RABEARIVELO",
+        "prenom": "Volana",
+        "sexe": "F",
+        "dateNaissance": "1963-08-05",
+        "telephone": "032 02 665 90",
+        "email": "volana.rabearivelo40@example.org",
+        "adresse": "Lot II K 107, Vavatenina",
+        "district": "Vavatenina",
+        "region": "Analanjirofo"
+      },
+      {
+        "nom": "RALAMBOMANANA",
+        "prenom": "Eric",
+        "sexe": "M",
+        "dateNaissance": "1983-11-05",
+        "telephone": "039 96 583 47",
+        "email": "eric.ralambomanana55@example.net",
+        "adresse": "Lot IV G 193, Benenitra",
+        "district": "Benenitra",
+        "region": "Atsimo-Andrefana"
+      },
+      {
+        "nom": "RANDRIAMANANTENA",
+        "prenom": "Vola",
+        "sexe": "F",
+        "dateNaissance": "1990-09-22",
+        "telephone": "039 38 384 35",
+        "email": "vola.randriamanantena83@example.org",
+        "adresse": "Lot VI H 31, Ambohimahasoa",
+        "district": "Ambohimahasoa",
+        "region": "Haute Matsiatra"
+      },
+      {
+        "nom": "RAZAFINDRABE",
+        "prenom": "Eric",
+        "sexe": "M",
+        "dateNaissance": "1989-01-06",
+        "telephone": "038 77 189 54",
+        "email": "eric.razafindrabe8@example.org",
+        "adresse": "Lot VI H 84, Beroroha",
+        "district": "Beroroha",
+        "region": "Atsimo-Andrefana"
+      },
+      {
+        "nom": "RAFANOMEZANTSOA",
+        "prenom": "Tahina",
+        "sexe": "M",
+        "dateNaissance": "1961-12-28",
+        "telephone": "033 01 388 60",
+        "email": "tahina.rafanomezantsoa4@example.com",
+        "adresse": "Lot V C 171, Soalala",
+        "district": "Soalala",
+        "region": "Boeny"
+      }
+    ],
+    "texte": [
+      {
+        "nom": "RAZAFIMAHATRATRA",
+        "prenom": "Eric",
+        "sexe": "M",
+        "dateNaissance": "1991-07-18",
+        "telephone": "037 88 189 44",
+        "email": "eric.razafimahatratra26@example.net",
+        "adresse": "Lot III J 193, Moramanga",
+        "district": "Moramanga",
+        "region": "Alaotra-Mangoro"
+      },
+      {
+        "nom": "RALAMBOMANANA",
+        "prenom": "Naina",
+        "sexe": "M",
+        "dateNaissance": "1987-06-10",
+        "telephone": "033 50 754 26",
+        "email": "naina.ralambomanana56@example.net",
+        "adresse": "Lot IV C 175, Lalangina",
+        "district": "Lalangina",
+        "region": "Haute Matsiatra"
+      },
+      {
+        "nom": "RAKOTONDRABE",
+        "prenom": "Feno",
+        "sexe": "M",
+        "dateNaissance": "1995-10-14",
+        "telephone": "038 92 649 74",
+        "email": "feno.rakotondrabe63@example.net",
+        "adresse": "Lot III F 140, Boriziny Vaovao",
+        "district": "Boriziny Vaovao",
+        "region": "Sofia"
+      },
+      {
+        "nom": "RANDRIAMAMPIONONA",
+        "prenom": "Malala",
+        "sexe": "F",
+        "dateNaissance": "2000-04-17",
+        "telephone": "035 34 178 05",
+        "email": "malala.randriamampionona61@example.net",
+        "adresse": "Lot IV C 27, Fenoarivo Afovoany",
+        "district": "Fenoarivo Afovoany",
+        "region": "Bongolava"
+      },
+      {
+        "nom": "ANDRIAMANALINA",
+        "prenom": "Tahina",
+        "sexe": "M",
+        "dateNaissance": "1972-01-14",
+        "telephone": "032 07 384 27",
+        "email": "tahina.andriamanalina73@example.net",
+        "adresse": "Lot VI K 142, Betafo",
+        "district": "Betafo",
+        "region": "Vakinankaratra"
+      }
+    ]
+  },
+  "methodes": {
+    "sexe": "F",
+    "prenomM": "Toky",
+    "prenomF": "Faniry",
+    "prenom": "Tsilavina",
+    "nom": "Razafindrakoto",
+    "nomComplet": "RAMAROSON Sitraka",
+    "telephone": "035 34 590 19",
+    "telephoneOrange": "037 58 231 94",
+    "email": "naina.rakotomalala64@example.net",
+    "district": {
+      "nom": "Farafangana",
+      "region": "Atsimo-Atsinanana",
+      "province": "Fianarantsoa"
+    },
+    "adresse": "Lot IV B 46, Vohipeno",
+    "montant": 885400,
+    "montant2": 8500,
+    "date": "1985-04-17",
+    "date2": "2020-09-17"
+  },
+  "anonymes": [
+    {
+      "valeur": "RAKOTO",
+      "type": "nom",
+      "secret": "",
+      "resultat": "RASAMIMANANA"
+    },
+    {
+      "valeur": "Rakotomalala",
+      "type": "nom",
+      "secret": "",
+      "resultat": "Ramaroson"
+    },
+    {
+      "valeur": "Hery",
+      "type": "prenom",
+      "secret": "",
+      "resultat": "Malala"
+    },
+    {
+      "valeur": "RABE Soa",
+      "type": "nomComplet",
+      "secret": "",
+      "resultat": "ANDRIAMANALINA Mamitiana"
+    },
+    {
+      "valeur": "034 11 222 33",
+      "type": "telephone",
+      "secret": "",
+      "resultat": "034 11 354 84"
+    },
+    {
+      "valeur": "+261321234567",
+      "type": "telephone",
+      "secret": "",
+      "resultat": "032 26 886 70"
+    },
+    {
+      "valeur": "pas un numéro",
+      "type": "telephone",
+      "secret": "",
+      "resultat": "034 14 291 04"
+    },
+    {
+      "valeur": "hery@exemple.mg",
+      "type": "email",
+      "secret": "",
+      "resultat": "njaka.rakotonirina81@example.org"
+    },
+    {
+      "valeur": "Lot II M 85 Antsakaviro",
+      "type": "adresse",
+      "secret": "",
+      "resultat": "Lot II D 94, Sakaraha"
+    },
+    {
+      "valeur": "450 000",
+      "type": "montant",
+      "secret": "",
+      "resultat": "435 700"
+    },
+    {
+      "valeur": "450000",
+      "type": "montant",
+      "secret": "",
+      "resultat": "432900"
+    },
+    {
+      "valeur": "1 200 000 Ar",
+      "type": "montant",
+      "secret": "",
+      "resultat": "1 302 100 Ar"
+    },
+    {
+      "valeur": "-75 000",
+      "type": "montant",
+      "secret": "",
+      "resultat": "-74 000"
+    },
+    {
+      "valeur": "1990-05-12",
+      "type": "date",
+      "secret": "",
+      "resultat": "1990-04-19"
+    },
+    {
+      "valeur": "101 211 123 456",
+      "type": "masquer",
+      "secret": "",
+      "resultat": "1** *** *** ***"
+    },
+    {
+      "valeur": "secret",
+      "type": "vider",
+      "secret": "",
+      "resultat": ""
+    },
+    {
+      "valeur": "Antananarivo",
+      "type": "garder",
+      "secret": "",
+      "resultat": "Antananarivo"
+    },
+    {
+      "valeur": "",
+      "type": "nom",
+      "secret": "",
+      "resultat": ""
+    },
+    {
+      "valeur": "RAKOTO",
+      "type": "nom",
+      "secret": "clé-2026",
+      "resultat": "RAZAFIMAHATRATRA"
+    },
+    {
+      "valeur": "Rakotomalala",
+      "type": "nom",
+      "secret": "clé-2026",
+      "resultat": "Ramiandrisoa"
+    },
+    {
+      "valeur": "Hery",
+      "type": "prenom",
+      "secret": "clé-2026",
+      "resultat": "Nomena"
+    },
+    {
+      "valeur": "RABE Soa",
+      "type": "nomComplet",
+      "secret": "clé-2026",
+      "resultat": "RAZAFIMAHATRATRA Christine"
+    },
+    {
+      "valeur": "034 11 222 33",
+      "type": "telephone",
+      "secret": "clé-2026",
+      "resultat": "034 51 367 64"
+    },
+    {
+      "valeur": "+261321234567",
+      "type": "telephone",
+      "secret": "clé-2026",
+      "resultat": "032 73 081 12"
+    },
+    {
+      "valeur": "pas un numéro",
+      "type": "telephone",
+      "secret": "clé-2026",
+      "resultat": "039 74 892 26"
+    },
+    {
+      "valeur": "hery@exemple.mg",
+      "type": "email",
+      "secret": "clé-2026",
+      "resultat": "bodo.rakotozafy48@example.net"
+    },
+    {
+      "valeur": "Lot II M 85 Antsakaviro",
+      "type": "adresse",
+      "secret": "clé-2026",
+      "resultat": "Lot IV J 4, Anosibe An'ala"
+    },
+    {
+      "valeur": "450 000",
+      "type": "montant",
+      "secret": "clé-2026",
+      "resultat": "424 700"
+    },
+    {
+      "valeur": "450000",
+      "type": "montant",
+      "secret": "clé-2026",
+      "resultat": "408200"
+    },
+    {
+      "valeur": "1 200 000 Ar",
+      "type": "montant",
+      "secret": "clé-2026",
+      "resultat": "1 260 300 Ar"
+    },
+    {
+      "valeur": "-75 000",
+      "type": "montant",
+      "secret": "clé-2026",
+      "resultat": "-75 800"
+    },
+    {
+      "valeur": "1990-05-12",
+      "type": "date",
+      "secret": "clé-2026",
+      "resultat": "1990-05-13"
+    },
+    {
+      "valeur": "101 211 123 456",
+      "type": "masquer",
+      "secret": "clé-2026",
+      "resultat": "1** *** *** ***"
+    },
+    {
+      "valeur": "secret",
+      "type": "vider",
+      "secret": "clé-2026",
+      "resultat": ""
+    },
+    {
+      "valeur": "Antananarivo",
+      "type": "garder",
+      "secret": "clé-2026",
+      "resultat": "Antananarivo"
+    },
+    {
+      "valeur": "",
+      "type": "nom",
+      "secret": "clé-2026",
+      "resultat": ""
+    },
+    {
+      "valeur": "RAKOTO",
+      "type": "nom",
+      "secret": 42,
+      "resultat": "RAKOTOBE"
+    },
+    {
+      "valeur": "Rakotomalala",
+      "type": "nom",
+      "secret": 42,
+      "resultat": "Rahaingo"
+    },
+    {
+      "valeur": "Hery",
+      "type": "prenom",
+      "secret": 42,
+      "resultat": "Njaka"
+    },
+    {
+      "valeur": "RABE Soa",
+      "type": "nomComplet",
+      "secret": 42,
+      "resultat": "RAHELIMALALA Sitraka"
+    },
+    {
+      "valeur": "034 11 222 33",
+      "type": "telephone",
+      "secret": 42,
+      "resultat": "034 99 337 95"
+    },
+    {
+      "valeur": "+261321234567",
+      "type": "telephone",
+      "secret": 42,
+      "resultat": "032 79 588 58"
+    },
+    {
+      "valeur": "pas un numéro",
+      "type": "telephone",
+      "secret": 42,
+      "resultat": "039 00 174 00"
+    },
+    {
+      "valeur": "hery@exemple.mg",
+      "type": "email",
+      "secret": 42,
+      "resultat": "feno.razanamparany72@example.org"
+    },
+    {
+      "valeur": "Lot II M 85 Antsakaviro",
+      "type": "adresse",
+      "secret": 42,
+      "resultat": "Lot III M 167, Tsihombe"
+    },
+    {
+      "valeur": "450 000",
+      "type": "montant",
+      "secret": 42,
+      "resultat": "449 800"
+    },
+    {
+      "valeur": "450000",
+      "type": "montant",
+      "secret": 42,
+      "resultat": "485800"
+    },
+    {
+      "valeur": "1 200 000 Ar",
+      "type": "montant",
+      "secret": 42,
+      "resultat": "1 303 300 Ar"
+    },
+    {
+      "valeur": "-75 000",
+      "type": "montant",
+      "secret": 42,
+      "resultat": "-76 700"
+    },
+    {
+      "valeur": "1990-05-12",
+      "type": "date",
+      "secret": 42,
+      "resultat": "1990-05-17"
+    },
+    {
+      "valeur": "101 211 123 456",
+      "type": "masquer",
+      "secret": 42,
+      "resultat": "1** *** *** ***"
+    },
+    {
+      "valeur": "secret",
+      "type": "vider",
+      "secret": 42,
+      "resultat": ""
+    },
+    {
+      "valeur": "Antananarivo",
+      "type": "garder",
+      "secret": 42,
+      "resultat": "Antananarivo"
+    },
+    {
+      "valeur": "",
+      "type": "nom",
+      "secret": 42,
+      "resultat": ""
+    }
+  ],
+  "csv": {
+    "entree": "Nom;Prénom;Téléphone;Salaire;Ville\r\nRAKOTO;Hery;034 11 222 33;450 000;Antsirabe\r\n\"RABE; fils\";Soa;0321234567;1200000;\"Toamasina\r\nport\"\r\nRAKOTO;Hery;034 11 222 33;450 000;Antsirabe\r\n",
+    "regles": {
+      "Nom": "nom",
+      "Prénom": "prenom",
+      "Téléphone": "telephone",
+      "Salaire": "montant"
+    },
+    "secret": "s",
+    "sortie": "Nom;Prénom;Téléphone;Salaire;Ville\r\nRASOA;Mamitiana;034 32 579 52;439 800;Antsirabe\r\nRandrianasolo;Mbola;032 41 805 95;1218300;\"Toamasina\r\nport\"\r\nRASOA;Mamitiana;034 32 579 52;439 800;Antsirabe\r\n",
+    "lu": {
+      "separateur": ";",
+      "entetes": [
+        "Nom",
+        "Prénom",
+        "Téléphone",
+        "Salaire",
+        "Ville"
+      ],
+      "lignes": [
+        [
+          "RAKOTO",
+          "Hery",
+          "034 11 222 33",
+          "450 000",
+          "Antsirabe"
+        ],
+        [
+          "RABE; fils",
+          "Soa",
+          "0321234567",
+          "1200000",
+          "Toamasina\r\nport"
+        ],
+        [
+          "RAKOTO",
+          "Hery",
+          "034 11 222 33",
+          "450 000",
+          "Antsirabe"
+        ]
+      ]
+    }
+  },
+  "colonnes": [
+    [
+      "Nom",
+      "nom"
+    ],
+    [
+      "Prénom",
+      "prenom"
+    ],
+    [
+      "Nom et prénom",
+      "nomComplet"
+    ],
+    [
+      "Téléphone",
+      "telephone"
+    ],
+    [
+      "Tel",
+      "telephone"
+    ],
+    [
+      "E-mail",
+      "email"
+    ],
+    [
+      "Adresse",
+      "adresse"
+    ],
+    [
+      "Salaire",
+      "montant"
+    ],
+    [
+      "Date de naissance",
+      "date"
+    ],
+    [
+      "CIN",
+      "masquer"
+    ],
+    [
+      "Ville",
+      "garder"
+    ],
+    [
+      "Contact",
+      "telephone"
+    ],
+    [
+      "Anarana",
+      "nom"
+    ]
+  ],
+  "ariary": [
+    [
+      "1 250 000 Ar",
+      1250000,
+      "1 250 000 Ar"
+    ],
+    [
+      "1.250.000",
+      1250000,
+      "1 250 000 Ar"
+    ],
+    [
+      "MGA 1,250,000",
+      1250000,
+      "1 250 000 Ar"
+    ],
+    [
+      "1 250 000,00",
+      1250000,
+      "1 250 000 Ar"
+    ],
+    [
+      "-5000",
+      -5000,
+      "-5 000 Ar"
+    ],
+    [
+      "300000 ariary",
+      300000,
+      "300 000 Ar"
+    ]
+  ]
+}
