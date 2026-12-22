@@ -78,7 +78,7 @@ g.montant(5000, 20000, 500);              // un multiple de 500 entre 5 000 et 2
 G.fauxPersonnes(3, 42);                   // [{ nom, prenom, sexe, dateNaissance, telephone, email, adresse, district, region }, …]
 ```
 
-## 3. Python (3.9+)
+## 3. Python (3.9+, testé automatiquement de 3.11 à 3.13)
 
 ```python
 import gasy_data as G
